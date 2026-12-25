@@ -44,5 +44,5 @@ COPY . .
 
 RUN make
 
-CMD [ "node", "server.js", "80" ]
+CMD [ "node", "server.js", "8080" ]
 
