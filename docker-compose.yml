@@ -5,5 +5,14 @@ services:
       context: ./
       dockerfile: ./docker/web/Dockerfile
     restart: unless-stopped
+    user: "1000:1000"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 256
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,noexec,size=64m,mode=1777
+    environment:
+      HOME: /tmp
     ports:
-      - "127.0.0.1:3000:80"
+      - "127.0.0.1:3000:8080"
