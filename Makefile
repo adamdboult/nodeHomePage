@@ -64,17 +64,14 @@ favicon:
 	cp -R ./src/img/compiled/. ./public
 
 packages:
+	cp src/site.css public/site.css
 	mkdir public/packages/
 	cp -R node_modules/mathjax/es5/.    ./public/packages/mathjax
-	cp -R node_modules/bootstrap/dist/. ./public/packages/bootstrap
 
 scripts:
 	mkdir ./public/js/
 	cp -R src/js/. public/js
 
-#styles:
-#	mkdir public/css/
-#	cp -R./src/styles/. ./public/css
 
 html:
 	cp -R src/html/. public/

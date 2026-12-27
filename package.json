@@ -1,6 +1,5 @@
 {
   "dependencies": {
-    "bootstrap": "^5.3.9",
     "express": "^4.22.3",
     "mathjax": "^3.2.2",
     "pug": "^3.0.4"

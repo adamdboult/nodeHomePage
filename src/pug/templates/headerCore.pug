@@ -7,40 +7,39 @@ html(lang="en")
 
 		title Adam Boult
 
-		link(rel="stylesheet", href="/packages/bootstrap/css/bootstrap.css")
-		script(src="/packages/bootstrap/js/bootstrap.bundle.js")
+		link(rel="stylesheet", href="/site.css")
 
 		script#MathJax-script(src="/packages/mathjax/tex-mml-chtml.js")
 
 	body
-		nav.navbar.navbar-expand-lg.navbar-dark.bg-primary
-			a.navbar-brand(href='/') Bou.lt
-			button.navbar-toggler(type="button", data-bs-toggle="collapse", data-bs-target="#navbarNavAltMarkup", aria-controls="navbarNavAltMarkup", aria-expanded="false", aria-label="Toggle navigation")
-				span.navbar-toggler-icon
-			div.collapse.navbar-collapse#navbarNavAltMarkup
-				ul.navbar-nav
-					li.nav-item.dropdown
-						a.nav-link.dropdown-toggle(href="#", role="button", data-bs-toggle="dropdown", aria-expanded="false") Projects
-						ul.dropdown-menu
+		nav.site-nav(aria-label="Main")
+			a.brand(href='/') Bou.lt
+			ul
+				li
+					details(name="navigation")
+						summary Projects
+						ul.menu
 							li
-								a.dropdown-item(href="https://www.artificialeconomist.com") ArtificialEconomist.com
+								a(href="https://www.artificialeconomist.com") ArtificialEconomist.com
 							li
-								a.dropdown-item(href="https://www.economoose.com") Economoose.com
+								a(href="https://www.economoose.com") Economoose.com
 							li
-								a.dropdown-item(href="https://www.yetipredict.com") YetiPredict.com
-					li.nav-item.dropdown
-						a.nav-link.dropdown-toggle(href="#", role="button", data-bs-toggle="dropdown", aria-expanded="false") Notes
-						div.dropdown-menu
+								a(href="https://www.yetipredict.com") YetiPredict.com
+				li
+					details(name="navigation")
+						summary Notes
+						div.menu
 							block dropdown
-					li.nav-item.dropdown
-						a.nav-link.dropdown-toggle(href="#", role="button", data-bs-toggle="dropdown", aria-expanded="false") AI pages
-						ul.dropdown-menu
+				li
+					details(name="navigation")
+						summary AI pages
+						ul.menu
 							li
-								a.dropdown-item(href="/mills-review-explorer.html") Mills Review explorer
-				ul.navbar-nav.ml-auto
-					li.nav-item
-						a.nav-link(href="https://github.com/adamdboult/") GitHub
-					li.nav-item
-						a.nav-link(href="https://www.linkedin.com/in/adamdboult") LinkedIn
+								a(href="/mills-review-explorer.html") Mills Review explorer
+			ul
+				li
+					a(href="https://github.com/adamdboult/") GitHub
+				li
+					a(href="https://www.linkedin.com/in/adamdboult") LinkedIn
 		block content
 
