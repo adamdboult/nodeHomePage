@@ -65,8 +65,6 @@ favicon:
 
 packages:
 	cp src/site.css public/site.css
-	mkdir public/packages/
-	cp -R node_modules/mathjax/es5/.    ./public/packages/mathjax
 
 scripts:
 	mkdir ./public/js/

@@ -10,9 +10,6 @@ importers:
       express:
         specifier: ^4.22.3
         version: 4.22.3
-      mathjax:
-        specifier: ^3.2.2
-        version: 3.2.2
       pug:
         specifier: ^3.0.4
         version: 3.0.4
@@ -873,12 +870,6 @@ packages:
         integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==,
       }
     engines: { node: ">= 0.4" }
-
-  mathjax@3.2.2:
-    resolution:
-      {
-        integrity: sha512-Bt+SSVU8eBG27zChVewOicYs7Xsdt40qm4+UpHyX7k0/O9NliPc+x77k1/FEsPsjKPZGJvtRZM1vO+geW0OhGw==,
-      }
 
   media-typer@0.3.0:
     resolution:
@@ -1874,8 +1865,6 @@ snapshots:
   lodash.merge@4.6.2: {}
 
   math-intrinsics@1.1.0: {}
-
-  mathjax@3.2.2: {}
 
   media-typer@0.3.0: {}
 

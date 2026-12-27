@@ -74,7 +74,7 @@ summary { cursor: pointer; }
 .sidebar { background: var(--wash); padding: 1rem; }
 .sidebar ul { padding-left: 1.25rem; }
 img { max-width: 100%; height: auto; }
-pre, table, mjx-container[display] { overflow-x: auto; max-width: 100%; }
+pre, table, p:has(> math) { overflow-x: auto; max-width: 100%; }
 pre { background: var(--wash); padding: 1rem; }
 table { display: block; border-collapse: collapse; }
 th, td { border: 1px solid var(--line); padding: .4rem .65rem; }

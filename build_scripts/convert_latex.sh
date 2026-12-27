@@ -77,10 +77,9 @@ for subject in built/pug/theory/*/; do
 		tex_basename="${tex_file##*/}"
 		html_basename="${html_file##*/}"
 		printf "        pandoc\n"
-		#pandoc $tex_file --mathjax -o $html_file
 		# Need to be in the directory for the \include stuff to work
 		cd "$(dirname "$tex_file")"
-		pandoc "$tex_basename" --mathjax -o "$html_basename"
+		pandoc "$tex_basename" --mathml -o "$html_basename"
 		cd "$current_dir"
 
 	done
