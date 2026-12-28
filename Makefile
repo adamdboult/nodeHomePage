@@ -21,7 +21,7 @@ VENV_DIR := .venv
 PYTHON := $(VENV_DIR)/bin/python
 
 
-all: clean favicon packages scripts html pug latex
+all: clean favicon packages scripts pug latex
 
 lock: lock_nodejs lock_python
 
@@ -64,21 +64,11 @@ favicon:
 	cp -R ./src/img/compiled/. ./public
 
 packages:
-	mkdir public/packages/
-	cp -R node_modules/mathjax/es5/.    ./public/packages/mathjax
-	cp -R node_modules/bootstrap/dist/. ./public/packages/bootstrap
+	cp src/site.css public/site.css
 
 scripts:
 	mkdir ./public/js/
 	cp -R src/js/. public/js
-
-#styles:
-#	mkdir public/css/
-#	cp -R./src/styles/. ./public/css
-
-html:
-	cp -R src/html/. public/
-	#cp src/html/mills-review-explorer.html public/index.html
 
 pug:
 	cp -R src/pug built/pug
